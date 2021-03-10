@@ -12,7 +12,7 @@ untuk query yang bisa digunakan antara lain:
     contoh:
          GET `http://localhost:3001/data/ultrasonik?limit=10`
 
-        _akan membatasi jumlah data yang diberi menjadi 10_
+         akan membatasi jumlah data yang diberi menjadi 10
 
 2. 'time'
    
