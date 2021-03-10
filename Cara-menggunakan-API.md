@@ -10,7 +10,8 @@ untuk query yang bisa digunakan antara lain:
     untuk membatasi data yang akan diberi
    
     contoh:
-         GET `http://localhost:3001/data/ultrasonik?limit=10`
+         
+    GET `http://localhost:3001/data/ultrasonik?limit=10`
 
          akan membatasi jumlah data yang diberi menjadi 10
 
