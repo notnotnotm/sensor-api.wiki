@@ -14,7 +14,7 @@ untuk query yang bisa digunakan antara lain:
     GET `http://localhost:3001/data/ultrasonik?limit=10`
 
 
-2. _time_
+2.  `time`
    
     untuk menyaring hasil berdasarkan waktu yang diberikan,
 
