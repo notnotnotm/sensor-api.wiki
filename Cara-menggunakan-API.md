@@ -12,13 +12,30 @@ untuk query yang bisa digunakan antara lain:
     contoh:
          
     GET `http://localhost:3001/data/ultrasonik?limit=10`
+***
+
 
 
 2.  `time`
    
     untuk menyaring hasil berdasarkan waktu yang diberikan,
 
-    format pencarian menggunakan String dan tidak dapat digunakan apabila ada kata yang terlewatkan
+    format pencarian menggunakan String dan tidak dapat digunakan apabila ada kata yang terlewatkan atau tidak urut
+
+    contoh:
+
+    GET `http://localhost:3001/data/ultrasonik?time=Thu Feb 05 2021 15:02` ✅
+    
+    GET `http://localhost:3001/data/ultrasonik?time=Feb 05 2021 15:02` ✅
+
+    GET `http://localhost:3001/data/ultrasonik?time=15:02` ✅
+
+    GET `http://localhost:3001/data/ultrasonik?time=Thu 2021 15:02` ❌
+
+    GET `http://localhost:3001/data/ultrasonik?time=Thu 2021 15:02 Thu` ❌
+
+***
+
 
 3. 'single'
 
