@@ -14,8 +14,12 @@ untuk query yang bisa digunakan antara lain:
     GET `http://localhost:3001/data/ultrasonik?limit=10`
 
 
-2. 'time'
+2. _time_
    
+    untuk menyaring hasil berdasarkan waktu yang diberikan,
+
+    format pencarian menggunakan String dan tidak dapat digunakan apabila ada kata yang terlewatkan
+
 3. 'single'
 
 Dalam pembuatan database mongoDB harus dibuat menggunakan database dengan nama **data**. Untuk perujukan installasi bisa dilihat [disini](https://docs.mongodb.com/manual/installation/). 
