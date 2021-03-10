@@ -7,13 +7,12 @@ contoh: GET `http://localhost:3001/data/ultrasonik`
 untuk query yang bisa digunakan antara lain: 
 1. `limit`
     
-    untuk membatasi data yang akan diberi
+    untuk membatasi data yang akan diberi sesuai dengan yang dicantumkan (besar tidak bisa 0 atau kurang dari 0)
    
     contoh:
          
     GET `http://localhost:3001/data/ultrasonik?limit=10`
 
-         akan membatasi jumlah data yang diberi menjadi 10
 
 2. 'time'
    
