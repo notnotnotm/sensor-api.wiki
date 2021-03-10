@@ -1,4 +1,4 @@
-# Untuk pengambilan data, gunakan request  
+# Untuk pengambilan data
  
 GET:` http://**alamat_api:PORT**/data/**nama_sensor**`
 
@@ -19,7 +19,7 @@ Dalam pembuatan database mongoDB harus dibuat menggunakan database dengan nama *
 
 
 
-# Untuk pengiriman data, gunakan request
+# Untuk pengiriman data
 POST:` http://**alamat_api:PORT**/data
 
 contoh: GET `https://localhost:3001/data`
