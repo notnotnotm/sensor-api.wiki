@@ -46,6 +46,16 @@ Kedua query ini dapat digunakan secara bersamaan.
 # Untuk pengiriman data
 POST:` http://**alamat_api:PORT**/data
 
-contoh: GET `https://localhost:3001/data`
+contoh: POST `https://localhost:3001/data`
+
+Untuk pengiriman data menggunakan ESP8266 atau mikrokontroller lainnya yang bisa diprogram menggunakan micropython, dapat menggunakan kode micropython yang ada di repository ini. Jika pengiriman menggunakan metode yang lain maka harus menggunakan format seperti di bawah ini.
+
+[{
+	“data”: nilai data, jika data lebih perlu diformat dengan bentuk JSON.,
+	“time”: timestamp.
+	“col” : nama sensor, misal ultrasonik, ultrasonik_2,
+}]
+
+dimana timestamp harus berbentuk format [Object Date Javascript](https://developer.mozilla.org/id/docs/Web/JavaScript/Reference/Global_Objects/Date), dimana yang dikirim adalah array berisi elemen Date yang beurutan.
 
 
