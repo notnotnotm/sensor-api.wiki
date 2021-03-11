@@ -39,7 +39,7 @@ untuk query yang bisa digunakan antara lain:
 
 
 Kedua query ini dapat digunakan secara bersamaan.
-![Contoh tampilan.](https://imgur.com/a/a8o21RD)
+[Contoh tampilan.](https://imgur.com/a/a8o21RD)
 
 
 
