@@ -20,19 +20,20 @@ untuk query yang bisa digunakan antara lain:
    
     untuk menyaring hasil berdasarkan waktu yang diberikan,
 
-    format pencarian menggunakan String dan tidak dapat digunakan apabila ada kata yang terlewatkan atau tidak urut
+    format pencarian menggunakan String dan tidak dapat digunakan apabila ada kata yang terlewatkan atau tidak urut, untuk tiap spasi 
+    berikan tanda '+'
 
     contoh:
 
-    GET `http://localhost:3001/data/ultrasonik?time=Thu Feb 05 2021 15:02` ✅
+    GET `http://localhost:3001/data/ultrasonik?time=Thu+Feb+05+2021+15:02` ✅
     
-    GET `http://localhost:3001/data/ultrasonik?time=Feb 05 2021 15:02` ✅
+    GET `http://localhost:3001/data/ultrasonik?time=Feb+05+2021+15:02` ✅
 
     GET `http://localhost:3001/data/ultrasonik?time=15:02` ✅
 
-    GET `http://localhost:3001/data/ultrasonik?time=Thu 2021 15:02` ❌
+    GET `http://localhost:3001/data/ultrasonik?time=Thu+2021+15:02` ❌
 
-    GET `http://localhost:3001/data/ultrasonik?time=Thu 2021 15:02 Thu` ❌
+    GET `http://localhost:3001/data/ultrasonik?time=2021+15:02+Thu` ❌
 
 ***
 
