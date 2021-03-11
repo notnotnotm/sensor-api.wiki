@@ -38,10 +38,7 @@ untuk query yang bisa digunakan antara lain:
 ***
 
 
-3. 'single'
-
-Dalam pembuatan database mongoDB harus dibuat menggunakan database dengan nama **data**. Untuk perujukan installasi bisa dilihat [disini](https://docs.mongodb.com/manual/installation/). 
-
+Kedua query ini dapat digunakan secara bersamaan.
 
 
 
